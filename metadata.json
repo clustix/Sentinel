@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel System Monitor",
+  "description": "A minimalist, terminal-style system monitoring dashboard with real-time metrics, Docker container tracking, and AI-powered system analysis.",
+  "requestFramePermissions": []
+}
